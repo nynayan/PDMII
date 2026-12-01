@@ -58,7 +58,7 @@ public class tela_quiz extends AppCompatActivity implements NavigationView.OnNav
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-
+// eu sou nayan
         toolbar = findViewById(R.id.toolbarQuiz);
         setSupportActionBar(toolbar);
 
