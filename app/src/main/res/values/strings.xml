@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">ProjetoPDMII</string>
+    <string name="navigation_drawer_open">Abrir menu</string>
+    <string name="navigation_drawer_close">Fechar menu</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_quiz">Quiz Android</string>
+    <string name="menu_playlist">Músicas / Playlist</string>
+    <string name="menu_sobre">Sobre o Desenvolvedor</string>
 </resources>
